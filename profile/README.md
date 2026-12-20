@@ -1,0 +1,53 @@
+# Boolean Works
+
+**Web, AI and app studio.** Websites, booking systems, AI assistants and automation for clients in the US, UK, Australia and UAE.
+
+[booleanworks.com](https://booleanworks.com)
+
+---
+
+## What we build
+
+| | |
+|---|---|
+| **Websites that bring in work** | Fast, accessible marketing and service sites. Lighthouse 100s, not a template. |
+| **Booking systems** | Real availability rules, slot pickers, reminders, and an admin view the owner can actually run. |
+| **AI assistants** | WhatsApp and voice assistants that answer from your prices and book from your diary, with tool calls — not a chatbot that makes things up. |
+| **Automation** | Enquiry-to-CRM pipelines, webhooks, retries and run logs. |
+| **Mobile apps** | React Native and Expo, shipped to the web too. |
+
+---
+
+## Products
+
+Thirteen products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
+
+| Product | What it is | Live |
+|---|---|---|
+| [Askridge](https://github.com/boolean-works/askridge-ai-search-visibility) | AI search visibility checker across Claude, ChatGPT, Gemini and Perplexity | [askridge-ai-search-visibility.vercel.app](https://askridge-ai-search-visibility.vercel.app) |
+| [Wrenline](https://github.com/boolean-works/wrenline-ai-receptionist) | AI voice receptionist for clinics, with a demo you talk to in the browser | [wrenline-ai-receptionist.vercel.app](https://wrenline-ai-receptionist.vercel.app) |
+| [Baton](https://github.com/boolean-works/baton-ai-whatsapp-assistant) | AI WhatsApp assistant that answers from your price list and books | [baton-ai-whatsapp-assistant.vercel.app](https://baton-ai-whatsapp-assistant.vercel.app) |
+| [Formwire](https://github.com/boolean-works/formwire-automation) | Enquiry-to-CRM automation with a visual flow builder and real run logs | [formwire-automation.vercel.app](https://formwire-automation.vercel.app) |
+| [Quarterline](https://github.com/boolean-works/quarterline-saas-analytics) | SaaS revenue analytics: MRR, NRR, churn, cohort retention | [quarterline-saas-analytics.vercel.app](https://quarterline-saas-analytics.vercel.app) |
+| [Tradewren](https://github.com/boolean-works/tradewren-home-services-app) | Home-services booking app in Expo, with live job tracking | [tradewren-home-services-app.vercel.app](https://tradewren-home-services-app.vercel.app) |
+| [PathAbroad](https://github.com/boolean-works/pathabroad-study-abroad-crm) | Study-abroad eligibility quiz feeding a counsellor CRM | [pathabroad-study-abroad-crm.vercel.app](https://pathabroad-study-abroad-crm.vercel.app) |
+| [Northbridge](https://github.com/boolean-works/northbridge-dental-booking) | Dental clinic booking site: live slots, reschedule links, admin calendar | [northbridge-dental-booking.vercel.app](https://northbridge-dental-booking.vercel.app) |
+| [Brassbridge](https://github.com/boolean-works/brassbridge-lettings-estate-agent) | Estate agent site with list-and-map search and viewing booking | [brassbridge-lettings-estate-agent.vercel.app](https://brassbridge-lettings-estate-agent.vercel.app) |
+| [Ashcombe Law](https://github.com/boolean-works/ashcombe-law-firm) | Law firm site: price transparency, secure enquiries with uploads | [ashcombe-law-firm.vercel.app](https://ashcombe-law-firm.vercel.app) |
+| [Atelier Noor](https://github.com/boolean-works/atelier-noor-interiors) | Interior design studio site, bilingual English/Arabic with full RTL | [atelier-noor-interiors.vercel.app](https://atelier-noor-interiors.vercel.app) |
+| [Linen & Lark](https://github.com/boolean-works/linen-and-lark-photography) | Wedding photographer site: instant date checker, private client galleries | [linen-and-lark-photography.vercel.app](https://linen-and-lark-photography.vercel.app) |
+| [Velvet Brush](https://github.com/boolean-works/velvet-brush-bridal-makeup) | Bridal makeup booking with deposits and travel-fee pricing | [velvet-brush-bridal-makeup.vercel.app](https://velvet-brush-bridal-makeup.vercel.app) |
+
+---
+
+## How we build
+
+- **Next.js, TypeScript strict, Tailwind.** React Native and Expo for mobile. Node and Go on the back end.
+- **Lighthouse 100s on mobile**, WCAG AA contrast, 44px tap targets, no horizontal scroll at 360px. Checked on the live URL, not on localhost.
+- **Playwright end-to-end tests** that run against production, not just a dev server.
+- **Every integration sits behind an adapter** and switches on with its own key, so a demo never breaks because a free tier ran out.
+- **No invented numbers.** Scores, limits and caveats are written down, including the ones that are unflattering.
+
+---
+
+Want something like this built? → **[booleanworks.com](https://booleanworks.com)**
