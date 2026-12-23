@@ -20,10 +20,15 @@
 
 ## Products
 
-Thirteen products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
+Eighteen products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
 
 | Product | What it is | Live |
 |---|---|---|
+| [Fairlead](https://github.com/boolean-works/fairlead-mcp-server) | Remote MCP server that lets AI assistants book appointments safely, with docs and a browser playground | [fairlead-mcp-server.vercel.app](https://fairlead-mcp-server.vercel.app) |
+| [Gangway](https://github.com/boolean-works/gangway-saas-starter) | SaaS starter: accounts, organisations, server-checked roles and per-seat Stripe billing | [gangway-saas-starter.vercel.app](https://gangway-saas-starter.vercel.app) |
+| [Plimsoll](https://github.com/boolean-works/plimsoll-ai-app-health-check) | Security health check for apps built with Lovable, Bolt or Cursor | [plimsoll-ai-app-health-check.vercel.app](https://plimsoll-ai-app-health-check.vercel.app) |
+| [Lectern](https://github.com/boolean-works/lectern-document-assistant) | Ask your own PDFs questions and get answers with the page they came from | [lectern-document-assistant.vercel.app](https://lectern-document-assistant.vercel.app) |
+| [Plumbline](https://github.com/boolean-works/plumbline-ai-agent-testing) | Regression tests for AI assistants, run against a live agent, with a CI gate | [plumbline-ai-agent-testing.vercel.app](https://plumbline-ai-agent-testing.vercel.app) |
 | [Askridge](https://github.com/boolean-works/askridge-ai-search-visibility) | AI search visibility checker across Claude, ChatGPT, Gemini and Perplexity | [askridge-ai-search-visibility.vercel.app](https://askridge-ai-search-visibility.vercel.app) |
 | [Wrenline](https://github.com/boolean-works/wrenline-ai-receptionist) | AI voice receptionist for clinics, with a demo you talk to in the browser | [wrenline-ai-receptionist.vercel.app](https://wrenline-ai-receptionist.vercel.app) |
 | [Baton](https://github.com/boolean-works/baton-ai-whatsapp-assistant) | AI WhatsApp assistant that answers from your price list and books | [baton-ai-whatsapp-assistant.vercel.app](https://baton-ai-whatsapp-assistant.vercel.app) |
