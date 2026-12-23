@@ -20,10 +20,11 @@
 
 ## Products
 
-Twenty products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
+Twenty-one products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
 
 | Product | What it is | Live |
 |---|---|---|
+| [Banister](https://github.com/boolean-works/banister-accessibility-fix) | Website accessibility audit: failures grouped by WCAG 2.2 criterion with the code fix, manual checks and a statement; sample site 90 automated failures to 0 | [banister-accessibility-fix.vercel.app](https://banister-accessibility-fix.vercel.app) |
 | [Bellpull](https://github.com/boolean-works/bellpull-instant-lead-reply) | Missed-call text-back for trade businesses: replies in seconds, quotes from the price book, books a real window, hands emergencies to a person | [bellpull-instant-lead-reply.vercel.app](https://bellpull-instant-lead-reply.vercel.app) |
 | [Bodkin](https://github.com/boolean-works/bodkin-form-filler) | Chrome extension that fills business forms from one saved profile; never submits, never touches passwords or cards | [bodkin-form-filler.vercel.app](https://bodkin-form-filler.vercel.app) |
 | [Fairlead](https://github.com/boolean-works/fairlead-mcp-server) | Remote MCP server that lets AI assistants book appointments safely, with docs and a browser playground | [fairlead-mcp-server.vercel.app](https://fairlead-mcp-server.vercel.app) |
