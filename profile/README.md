@@ -20,10 +20,11 @@
 
 ## Products
 
-Eighteen products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
+Nineteen products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
 
 | Product | What it is | Live |
 |---|---|---|
+| [Bodkin](https://github.com/boolean-works/bodkin-form-filler) | Chrome extension that fills business forms from one saved profile; never submits, never touches passwords or cards | [bodkin-form-filler.vercel.app](https://bodkin-form-filler.vercel.app) |
 | [Fairlead](https://github.com/boolean-works/fairlead-mcp-server) | Remote MCP server that lets AI assistants book appointments safely, with docs and a browser playground | [fairlead-mcp-server.vercel.app](https://fairlead-mcp-server.vercel.app) |
 | [Gangway](https://github.com/boolean-works/gangway-saas-starter) | SaaS starter: accounts, organisations, server-checked roles and per-seat Stripe billing | [gangway-saas-starter.vercel.app](https://gangway-saas-starter.vercel.app) |
 | [Plimsoll](https://github.com/boolean-works/plimsoll-ai-app-health-check) | Security health check for apps built with Lovable, Bolt or Cursor | [plimsoll-ai-app-health-check.vercel.app](https://plimsoll-ai-app-health-check.vercel.app) |
