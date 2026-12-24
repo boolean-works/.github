@@ -20,7 +20,7 @@
 
 ## Products
 
-Twenty-seven products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
+Twenty-eight products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
 
 | Product | What it is | Live |
 |---|---|---|
@@ -33,6 +33,7 @@ Twenty-seven products we built and shipped end to end — every one is live, ope
 | [Billhook](https://github.com/boolean-works/billhook-invoice-chaser) | Invoice chasing for UK trades: polite reminders with a pay-now link in every email, paused the moment a customer queries or promises, with late-payment interest for business customers only | [billhook-invoice-chaser.vercel.app](https://billhook-invoice-chaser.vercel.app) |
 | [Ladebook](https://github.com/boolean-works/ladebook-document-reader) | Reads freight paperwork for US brokers with a confidence score and page location for every value, a review queue, and cross-document checks before the carrier is paid | [ladebook-document-reader.vercel.app](https://ladebook-document-reader.vercel.app) |
 | [Lettertray](https://github.com/boolean-works/lettertray-inbox-assistant) | Shared-inbox assistant for property managers: emergencies caught by plain rules before any AI, every email routed with a reply timer, and drafts that quote the agency's own policy for a person to send | [lettertray-inbox-assistant.vercel.app](https://lettertray-inbox-assistant.vercel.app) |
+| [Tillroll](https://github.com/boolean-works/tillroll-shop-autopilot) | Embedded Shopify app for a small shop: product descriptions checked against the facts and approved before publishing, stock kept in step with a market stall's sheet, and basket reminders sent only with consent | [tillroll-shop-autopilot.vercel.app](https://tillroll-shop-autopilot.vercel.app) |
 | [Gangway](https://github.com/boolean-works/gangway-saas-starter) | SaaS starter: accounts, organisations, server-checked roles and per-seat Stripe billing | [gangway-saas-starter.vercel.app](https://gangway-saas-starter.vercel.app) |
 | [Holdfast](https://github.com/boolean-works/holdfast-no-show-stopper) | No-show stopper for clinics and salons: deposits with the refund rules shown before payment, a 48/24/2-hour reminder ladder, and a waitlist that refills cancelled times with a timed hold | [holdfast-no-show-stopper.vercel.app](https://holdfast-no-show-stopper.vercel.app) |
 | [Plimsoll](https://github.com/boolean-works/plimsoll-ai-app-health-check) | Security health check for apps built with Lovable, Bolt or Cursor | [plimsoll-ai-app-health-check.vercel.app](https://plimsoll-ai-app-health-check.vercel.app) |
