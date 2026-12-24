@@ -20,7 +20,7 @@
 
 ## Products
 
-Twenty-four products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
+Twenty-five products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
 
 | Product | What it is | Live |
 |---|---|---|
@@ -30,6 +30,7 @@ Twenty-four products we built and shipped end to end — every one is live, open
 | [Fairlead](https://github.com/boolean-works/fairlead-mcp-server) | Remote MCP server that lets AI assistants book appointments safely, with docs and a browser playground | [fairlead-mcp-server.vercel.app](https://fairlead-mcp-server.vercel.app) |
 | [Fairword](https://github.com/boolean-works/fairword-review-engine) | Review engine for garages and local services: one request and one follow-up to every customer, a private line to the owner beside the Google link, and owner-approved replies to every review | [fairword-review-engine.vercel.app](https://fairword-review-engine.vercel.app) |
 | [Hearthward](https://github.com/boolean-works/hearthward-customer-winback) | Vaccine reminder and win-back texts and emails for a vet clinic, sent only with consent on record, at 10am in each client's own timezone, with every booking traced to its message | [hearthward-customer-winback.vercel.app](https://hearthward-customer-winback.vercel.app) |
+| [Billhook](https://github.com/boolean-works/billhook-invoice-chaser) | Invoice chasing for UK trades: polite reminders with a pay-now link in every email, paused the moment a customer queries or promises, with late-payment interest for business customers only | [billhook-invoice-chaser.vercel.app](https://billhook-invoice-chaser.vercel.app) |
 | [Gangway](https://github.com/boolean-works/gangway-saas-starter) | SaaS starter: accounts, organisations, server-checked roles and per-seat Stripe billing | [gangway-saas-starter.vercel.app](https://gangway-saas-starter.vercel.app) |
 | [Holdfast](https://github.com/boolean-works/holdfast-no-show-stopper) | No-show stopper for clinics and salons: deposits with the refund rules shown before payment, a 48/24/2-hour reminder ladder, and a waitlist that refills cancelled times with a timed hold | [holdfast-no-show-stopper.vercel.app](https://holdfast-no-show-stopper.vercel.app) |
 | [Plimsoll](https://github.com/boolean-works/plimsoll-ai-app-health-check) | Security health check for apps built with Lovable, Bolt or Cursor | [plimsoll-ai-app-health-check.vercel.app](https://plimsoll-ai-app-health-check.vercel.app) |
