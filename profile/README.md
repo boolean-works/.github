@@ -20,7 +20,7 @@
 
 ## Products
 
-Twenty-one products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
+Twenty-two products we built and shipped end to end — every one is live, open source, and tested against its production URL. They are our own products, built to show how we work; the businesses inside them are fictional sample content.
 
 | Product | What it is | Live |
 |---|---|---|
@@ -29,6 +29,7 @@ Twenty-one products we built and shipped end to end — every one is live, open 
 | [Bodkin](https://github.com/boolean-works/bodkin-form-filler) | Chrome extension that fills business forms from one saved profile; never submits, never touches passwords or cards | [bodkin-form-filler.vercel.app](https://bodkin-form-filler.vercel.app) |
 | [Fairlead](https://github.com/boolean-works/fairlead-mcp-server) | Remote MCP server that lets AI assistants book appointments safely, with docs and a browser playground | [fairlead-mcp-server.vercel.app](https://fairlead-mcp-server.vercel.app) |
 | [Gangway](https://github.com/boolean-works/gangway-saas-starter) | SaaS starter: accounts, organisations, server-checked roles and per-seat Stripe billing | [gangway-saas-starter.vercel.app](https://gangway-saas-starter.vercel.app) |
+| [Holdfast](https://github.com/boolean-works/holdfast-no-show-stopper) | No-show stopper for clinics and salons: deposits with the refund rules shown before payment, a 48/24/2-hour reminder ladder, and a waitlist that refills cancelled times with a timed hold | [holdfast-no-show-stopper.vercel.app](https://holdfast-no-show-stopper.vercel.app) |
 | [Plimsoll](https://github.com/boolean-works/plimsoll-ai-app-health-check) | Security health check for apps built with Lovable, Bolt or Cursor | [plimsoll-ai-app-health-check.vercel.app](https://plimsoll-ai-app-health-check.vercel.app) |
 | [Lectern](https://github.com/boolean-works/lectern-document-assistant) | Ask your own PDFs questions and get answers with the page they came from | [lectern-document-assistant.vercel.app](https://lectern-document-assistant.vercel.app) |
 | [Plumbline](https://github.com/boolean-works/plumbline-ai-agent-testing) | Regression tests for AI assistants, run against a live agent, with a CI gate | [plumbline-ai-agent-testing.vercel.app](https://plumbline-ai-agent-testing.vercel.app) |
